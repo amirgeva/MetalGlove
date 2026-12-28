@@ -1,0 +1,8 @@
+{
+  "name": "metalglove",
+  "version-string": "0.1.0",
+  "description": "Overhead dungeon crawler: shoot the monsters, smash their generators and find the way out.",
+  "dependencies": [
+    "sdl2"
+  ]
+}
